@@ -1,5 +1,9 @@
 # Changelog
 
+## 17.18.0-1
+
+- Rebuild with Frida Gadget 17.18.0.
+
 ## 17.17.0-1
 
 - Rebuild with Frida Gadget 17.17.0.
